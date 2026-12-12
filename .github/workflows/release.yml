@@ -3,11 +3,12 @@ name: Release
 on:
   push:
     tags:
-      - '*'
+      - 'v*'
+  workflow_dispatch:
 
 jobs:
   publish-release:
-    if: github.repository == 'k1tbyte/Wand-Enhancer'
+    if: github.repository == 'wkolin-arch/V-Wurst-Enhancer'
     runs-on: windows-latest
     permissions:
       contents: write
